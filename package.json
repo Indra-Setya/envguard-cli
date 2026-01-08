@@ -1,0 +1,23 @@
+{
+  "name": "envguard-cli",
+  "version": "1.2.0",
+  "description": "Zero-dependency .env schema validator, secret leak scanner, and .env.example syncer for Node.js & CI pipelines.",
+  "type": "module",
+  "bin": {
+    "envguard": "./bin/envguard.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/envguard.js"
+  },
+  "keywords": ["dotenv", "env", "validator", "security", "secrets", "cli", "devops"],
+  "author": "Indra Setya Ari Irawan",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
